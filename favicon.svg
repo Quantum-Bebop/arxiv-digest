@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <title>arXiv quant-ph digest</title>
+  <rect width="512" height="512" rx="112" fill="#141210"/>
+  <!-- chi: a calligraphic descending stroke and a straight ascending one -->
+  <path d="M112 168c52-22 84 2 112 52l92 166c22 40 52 52 92 40" fill="none" stroke="#ece8e2" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M352 196 150 424" fill="none" stroke="#e0412f" stroke-width="42" stroke-linecap="round"/>
+  <!-- spark -->
+  <path d="M396 44Q404 112 472 120Q404 128 396 196Q388 128 320 120Q388 112 396 44Z" fill="#d97757"/>
+</svg>
