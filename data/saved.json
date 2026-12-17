@@ -44,5 +44,25 @@
   "savedAt": "2026-12-17T15:55:26.967Z",
   "savedDay": "2026-12-17",
   "read": false
+ },
+ "2612.25784": {
+  "id": "2612.25784",
+  "date": "2026-12-17",
+  "sec": "new",
+  "title": "Trained IQP Born machines are classically sampleable at their training precision",
+  "authors": "Jian Xu, Chao Li, Delu Zeng, Qibin Zhao",
+  "comments": "3 figures; includes supplemental material",
+  "subjects": "Quantum Physics (quant-ph); Machine Learning (cs.LG)",
+  "jref": "",
+  "abstract": "Classically trained, quantum deployed generative models built on instantaneous quantum polynomial (IQP) circuits now reach a thousand qubits, on the premise that quantum hardware is needed to sample from the trained circuit. For circuits with one- and two-body gates we give a closed-form classical sampler that reads only the trained parameters and needs neither data nor training. It matches every parity moment up to $4\\sum_{i<j\\in S}\\theta_{ij}^2$, and for dense couplings of order $n^{-1/2}$, the regime trained models occupy, its kernel discrepancy decays as $n^{-2}$, with an exact prefactor for random couplings. Every marginal on $k$ qubits agrees with the circuit's in total variation up to $O(k^2/n)$, so every training objective that is Lipschitz in few-qubit marginals is reproduced, while a global parity can tell the two apart. On four public models with 484 to 1000 qubits it reaches MMD$^2$ between $10^{-7}$ and $4\\times10^{-6}$.",
+  "mi": [
+   "Classical simulation",
+   "IQP",
+   "Generative models"
+  ],
+  "ma": [],
+  "savedAt": "2026-12-17T15:55:34.042Z",
+  "savedDay": "2026-12-17",
+  "read": false
  }
 }
