@@ -128,5 +128,23 @@
   "savedAt": "2026-12-18T10:17:17.005Z",
   "savedDay": "2026-12-18",
   "read": false
+ },
+ "2612.29234": {
+  "id": "2612.29234",
+  "date": "2026-12-18",
+  "sec": "new",
+  "title": "The Page curve in a random pure Gaussian model",
+  "authors": "Erik Aurell, Hong-Li Zeng",
+  "comments": "6 pages, 32 references, 8 appendices",
+  "subjects": "Quantum Physics (quant-ph); Statistical Mechanics (cond-mat.stat-mech); General Relativity and Quantum Cosmology (gr-qc)",
+  "jref": "",
+  "abstract": "The Page curve is the von Neumann entropy of a substate of a total pure state as a function of the relative size of the substate. We consider a random pure Gaussian state model, and determine most of the corresponding Page curve in a truncated model of Hawking radiation.",
+  "mi": [
+   "Continuous-variable quantum information"
+  ],
+  "ma": [],
+  "savedAt": "2026-12-18T10:17:33.904Z",
+  "savedDay": "2026-12-18",
+  "read": false
  }
 }
