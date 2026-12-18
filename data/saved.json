@@ -105,5 +105,28 @@
   "savedAt": "2026-12-18T10:16:26.497Z",
   "savedDay": "2026-12-18",
   "read": false
+ },
+ "2612.28837": {
+  "id": "2612.28837",
+  "date": "2026-12-18",
+  "sec": "new",
+  "title": "Statistical mechanics of quantum resources in doped Clifford matchgate circuits",
+  "authors": "Emanuele Tirrito, Guglielmo Lami, Alessio Paviglianiti, Xhek Turkeshi",
+  "comments": "",
+  "subjects": "Quantum Physics (quant-ph); Statistical Mechanics (cond-mat.stat-mech)",
+  "jref": "",
+  "abstract": "Quantum resources characterize the nonclassical nature of quantum many-body systems. Quantified by nonlinear functionals of the state, their out-of-equilibrium behavior has been studied mostly numerically in small systems, leaving the thermodynamic limit largely unexplored. Here, we study a class of dynamical models that admit a simple, unifying statistical-mechanical framework to keep track of multiple quantum resources at once: doped Clifford matchgate circuits. These models intersperse unitary gates that are free for both fermionic non-Gaussianity and nonstabilizerness with controlled injection (doping) of non-Gaussianity and/or magic. Their analytical tractability stems from the baseline: without doping, the evolution reduces to a diffusive model of Majorana pairs (arcs), previously used to capture diffusive entanglement growth and here extended to the participation entropy. Doping at rate $q$ with SWAP gates breaks Gaussianity while preserving the Clifford structure, driving the late-time evolution to random stabilizer states and revealing a sharp hierarchy of timescales at low doping: non-Gaussianity becomes extensive first on $t_{\\rm NG}\\sim q^{-1}$ following a parameter-free analytical growth law; the participation entropy equilibrates parametrically later, requiring times at least of order $q^{-1}\\ln N$; and entanglement, strictly bounded above by non-Gaussianity beyond the Gaussian contribution, saturates to a volume law on the timescale $t_{\\rm sat}\\sim N/\\sqrt{q}$, parametrically exceeding both $t_{\\rm NG}$ and the $q^{-1}\\ln N$ saturation scale of non-Gaussianity. Finally, when both stabilizerness and Gaussianity are broken via $ZZ$-rotated fSWAP doping, unraveling the circuit into Clifford trajectories extends this description at a rescaled doping rate, reproducing the leading non-Gaussianity growth and the subsystem purity up to trajectory-interference terms.",
+  "mi": [
+   "Magic",
+   "Non-stabilizerness",
+   "Non-gaussianity",
+   "Quantum information and many-body systems"
+  ],
+  "ma": [
+   "Guglielmo Lami"
+  ],
+  "savedAt": "2026-12-18T10:17:17.005Z",
+  "savedDay": "2026-12-18",
+  "read": false
  }
 }
