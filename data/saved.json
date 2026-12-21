@@ -146,5 +146,25 @@
   "savedAt": "2026-12-18T10:17:33.904Z",
   "savedDay": "2026-12-18",
   "read": false
+ },
+ "2612.31330": {
+  "id": "2612.31330",
+  "date": "2026-12-21",
+  "sec": "new",
+  "title": "Computational complexity of sample-based quantum diagonalization",
+  "authors": "Joel Rajakumar, Su-un Lee, Riccardo Molteni, Leo Zhou, Javier Robledo-Moreno, Kunal Sharma, Will Kirby, Abhinav Deshpande",
+  "comments": "65 pages, 1 figure. Comments welcome",
+  "subjects": "Quantum Physics (quant-ph); Computational Complexity (cs.CC)",
+  "jref": "",
+  "abstract": "Sample-based quantum diagonalization (SQD) methods estimate ground-state energies by classically diagonalizing a Hamiltonian in a subspace spanned by configurations sampled from a quantum computer. One such algorithm, sample-based Krylov quantum diagonalization (SKQD), admits a convergence guarantee under conditions similar to those for quantum phase estimation, with the additional requirement that the ground state be approximately sparse in a known product basis. This sparsity condition raises the question of whether such methods can outperform classical algorithms for approximating ground states. Here we construct a family of local Hamiltonians for which estimating the ground-state energy to a specified inverse-polynomial accuracy is at least as hard as integer factoring, and show that SKQD achieves that accuracy in polynomial time. More generally, we show that finding a polynomially sized set of configurations on which classical diagonalization certifies low energy is solvable by SKQD and complete for $\\mathsf{FNP} \\cap \\mathsf{FBQP}$, the class of search problems solvable on a quantum computer and verifiable on a classical one. Thus SKQD achieves the full computational power of sample-based methods and can realize any instance of classically verifiable quantum advantage. These hard instances illustrate problem features that can lead to SKQD outperforming classical solvers. We characterize corresponding parameter regimes in which our improved convergence bounds guarantee inverse-polynomial accuracy for SKQD but only constant accuracy for a classical analogue of SKQD, the truncated power method.",
+  "mi": [
+   "Quantum advantage"
+  ],
+  "ma": [
+   "Riccardo Molteni"
+  ],
+  "savedAt": "2026-12-21T09:56:31.786Z",
+  "savedDay": "2026-12-21",
+  "read": false
  }
 }
