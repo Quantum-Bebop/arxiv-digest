@@ -166,5 +166,23 @@
   "savedAt": "2026-12-21T09:56:31.786Z",
   "savedDay": "2026-12-21",
   "read": false
+ },
+ "2612.37910": {
+  "id": "2612.37910",
+  "date": "2026-12-24",
+  "sec": "new",
+  "title": "Quantum Echo State Networks for Multi-Step Forecasting of Chaotic Dynamics",
+  "authors": "Giorgio Panichi, Francesco Monzani, Enrico Prati",
+  "comments": "15 pages, 5 figures, 2 tables",
+  "subjects": "Quantum Physics (quant-ph)",
+  "jref": "",
+  "abstract": "Predicting chaotic dynamical systems is a central challenge in climate science and Earth observation. We show that a quantum echo state network (QESN) implemented on superconducting hardware with fewer than 10 qubits achieves multi-step forecasts of the three-dimensional Lorenz-63 state vector with accuracy comparable to classical echo state networks under a feature-parity benchmarking protocol, as assessed through horizon-resolved NRMSE on a five-step forecast from one test origin. Direct multi-step forecasting avoids recursively feeding predictions back as inputs, which a measured quantum reservoir cannot support efficiently. A scalability analysis compares larger simulated QESNs and larger classical ESNs on longer time series, achieving median valid prediction times beyond one Lyapunov time. The results assess current device feasibility and scaling opportunities for chaotic time-series forecasting relevant to Earth observation.",
+  "mi": [
+   "Quantum reservoir computing (QRC)"
+  ],
+  "ma": [],
+  "savedAt": "2026-12-24T10:16:26.613Z",
+  "savedDay": "2026-12-24",
+  "read": false
  }
 }
