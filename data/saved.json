@@ -184,5 +184,25 @@
   "savedAt": "2026-12-24T10:16:26.613Z",
   "savedDay": "2026-12-24",
   "read": false
+ },
+ "2612.39327": {
+  "id": "2612.39327",
+  "date": "2026-12-24",
+  "sec": "new",
+  "title": "Measurement-efficient hybrid quantum-classical reservoir computing on a Rydberg processor",
+  "authors": "Filip Wudarski, Lorenzo Moro, Evan Philip, Shaheen Acheche, Antonio Sannia, Roberta Zambrini, Antonio A. Gentile, Davide Venturelli",
+  "comments": "",
+  "subjects": "Quantum Physics (quant-ph)",
+  "jref": "",
+  "abstract": "Quantum reservoir computers are often defined by quantum dynamics producing exact expectation values of observables, although estimating these on hardware requires many repeated measurements. This sampling cost is critical in autonomous forecasting, where measurement errors propagate through the feedback loop. We study how the feature map sets the sampling requirement in a hybrid reservoir that couples a globally driven neutral-atom register to classical recurrent memory. On a standard benchmark for forecasting chaotic dynamics, the conventional expectation-value feature map (EV-QRC) is highly sensitive to finite-sampling noise. We propose a discrete-Fourier-transform feature map (DFT-QRC), which builds nonlinear features directly from the measurement record and is approximately a function of single-atom outcome probabilities. In emulation, we uncover a trade-off between forecast horizon and measurement cost: exact EV-QRC gives the longest forecasts, but matching it by sampling is prohibitively expensive even for the shallowest circuit; DFT-QRC forecasts less far but needs only tens to a thousand shots per time step. We demonstrate its feasibility on Pasqal's Fresnel processor, running both training and autonomous prediction with eight-atom registers multiplexed on a 48-atom array. The map from measurement record to features is therefore a design parameter of quantum reservoir computing, to be chosen jointly with the input encoding to suit the available measurement budget.",
+  "mi": [
+   "Quantum reservoir computing (QRC)"
+  ],
+  "ma": [
+   "Roberta Zambrini"
+  ],
+  "savedAt": "2026-12-24T10:16:36.098Z",
+  "savedDay": "2026-12-24",
+  "read": false
  }
 }
