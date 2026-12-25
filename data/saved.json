@@ -204,5 +204,25 @@
   "savedAt": "2026-12-24T10:16:36.098Z",
   "savedDay": "2026-12-24",
   "read": false
+ },
+ "2612.40139": {
+  "id": "2612.40139",
+  "date": "2026-12-25",
+  "sec": "new",
+  "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer",
+  "authors": "Marlene Funck, Carla Sophie Rieger, Ricard Puig, Rebecca Chang, Quoc Chuong Nguyen, Sergi Ramos-Calderer, Supanut Thanasilp, Roland C. Farrell",
+  "comments": "47 pages, 11 figures",
+  "subjects": "Quantum Physics (quant-ph)",
+  "jref": "",
+  "abstract": "Preparing Gibbs states on quantum computers offers a route to exploring equilibrium phases and finite-temperature dynamics. Here, we introduce a classically trainable variational ansatz for preparing approximate Gibbs states and use it to study a quantum spin glass on Quantinuum's trapped-ion quantum computer. The ansatz requires no ancillas and consists of an ensemble of generalized IQP circuits controlled by an autoregressive belief network. Its structure permits efficient classical evaluation of the free energy, enabling training via free-energy minimization. Despite this, we present arguments that sampling measurement outcomes from subfamilies of the ansatz can be classically hard. We apply our ansatz to the transverse-field Ising model with random couplings and deploy the trained circuit ensembles on up to 96 qubits of the quantum processor. As the target temperature is lowered, we observe a transition from a paramagnet to a quantum spin glass that is consistent with quantum Monte Carlo calculations. The onset of glassy order is detected through both long-range spin-spin correlations and statistics of the measured bitstrings. Our ansatz can be applied to a broad range of systems and provides a NISQ-friendly starting point for quantum simulations at finite temperature.",
+  "mi": [
+   "IQP"
+  ],
+  "ma": [
+   "Supanut Thanasilp"
+  ],
+  "savedAt": "2026-12-25T11:18:43.440Z",
+  "savedDay": "2026-12-25",
+  "read": false
  }
 }
